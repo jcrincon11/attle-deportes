@@ -35,3 +35,7 @@ yarn-error.log*
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Capturas de trabajo
+.hallmark/
+.playwright-mcp/

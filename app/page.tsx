@@ -2,20 +2,23 @@ import Navbar from '@/components/layout/Navbar'
 import Hero from '@/components/sections/Hero'
 import BentoGrid from '@/components/sections/BentoGrid'
 import Proceso from '@/components/sections/Proceso'
+import ShowcaseCarousel from '@/components/sections/ShowcaseCarousel'
 import QuoteWizard from '@/components/sections/QuoteWizard'
 import Footer from '@/components/layout/Footer'
-import ScrollProgress from '@/components/ui/ScrollProgress'
 
 export default function Home() {
   return (
-    <main className="relative">
-      <ScrollProgress />
+    <>
+      <a className="saltar" href="#contenido">Saltar al contenido</a>
       <Navbar />
-      <Hero />
-      <BentoGrid />
-      <Proceso />
-      <QuoteWizard />
+      <main id="contenido">
+        <Hero />
+        <BentoGrid />
+        <Proceso />
+        <ShowcaseCarousel />
+        <QuoteWizard />
+      </main>
       <Footer />
-    </main>
+    </>
   )
 }
